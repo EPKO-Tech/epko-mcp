@@ -1,0 +1,93 @@
+# EPKO TECH MCP server
+
+Public [Model Context Protocol](https://modelcontextprotocol.io) server of **[EPKO TECH](https://epko.tech)**, a Polish team that builds custom software, automations and AI assistants for companies, and runs its own products.
+
+Connect it to your AI assistant and ask about EPKO: what we do, what it costs, what we have built, what we write about, and how to reach us. Reading needs no sign-in and no API key.
+
+| | |
+| --- | --- |
+| Endpoint | `https://epko.tech/mcp` |
+| Transport | Streamable HTTP (JSON-RPC over POST, stateless, no SSE) |
+| Auth | none |
+| Server card | [epko.tech/mcp/server-card](https://epko.tech/mcp/server-card) |
+| Registry name | `tech.epko/epko` in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=tech.epko) |
+| Languages | Polish (`pl`, default) and English (`en`) |
+| Website | [epko.tech](https://epko.tech) · [English version](https://epko.tech/en) |
+
+This repository holds the public description of the server: this README and [`server.json`](server.json), the manifest published to the MCP Registry. The server itself runs as part of the [epko.tech](https://epko.tech) website.
+
+## Connect
+
+**Claude Code**
+
+```bash
+claude mcp add --transport http epko https://epko.tech/mcp
+```
+
+**Claude Desktop, Cursor, Windsurf and other clients with remote servers** (`mcp.json` / `claude_desktop_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "epko": {
+      "type": "http",
+      "url": "https://epko.tech/mcp"
+    }
+  }
+}
+```
+
+**VS Code** (`.vscode/mcp.json`)
+
+```json
+{
+  "servers": {
+    "epko": { "type": "http", "url": "https://epko.tech/mcp" }
+  }
+}
+```
+
+**Plain HTTP**
+
+```bash
+curl -s https://epko.tech/mcp \
+  -H "content-type: application/json" \
+  -H "accept: application/json, text/event-stream" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_company_info","arguments":{"locale":"en"}}}'
+```
+
+## Tools
+
+Read tools are annotated `readOnlyHint: true` and return Markdown plus `structuredContent`.
+
+| Tool | What it returns |
+| --- | --- |
+| `get_company_info` | Who EPKO is, company registry data, e-mail, a link to book a free call, and how we work with clients. |
+| `list_services` | Services (AI implementation, websites, custom software, AI assistants, automations, technical consulting) and industry pages, with URLs. |
+| `list_products` | EPKO's own products: description, audience, status and URLs. |
+| `list_case_studies` | Case studies and client projects, optionally filtered by a phrase. |
+| `get_pricing` | The current price list from our ERP, net amounts. Assistants should quote only these numbers. |
+| `search_blog` | Blog posts by phrase, or the latest posts. |
+| `get_blog_post` | A full blog post in Markdown, by slug or URL. |
+| `get_sitemap` | Every public URL of epko.tech, grouped by section, with language and last update. |
+| `get_page` | Any public epko.tech page as clean Markdown. |
+| `send_inquiry` | Sends an inquiry to the EPKO team. Requires the user's explicit consent (`consent: true`). |
+| `request_free_audit` | Orders a free website audit (accessibility, cookies, security), delivered by e-mail. Requires explicit consent. |
+
+The two write tools are meant to be called only when the user asks for it, with the user's own details. Without `consent: true` the server refuses. Both share a rate limit.
+
+## Resources and prompts
+
+- Resources `epko://{pl,en}/{company,services,products,case-studies,pricing,sitemap}`, the same text as the matching tools, for clients that prefer to attach documents.
+- Resource template `https://epko.tech/{+path}`: any public page as Markdown.
+- Prompts `company_overview`, `estimate_project`, `draft_inquiry` and `free_website_audit`. Each one tells the assistant to take prices only from `get_pricing`, not to invent anything and not to send anything without consent.
+
+## Other ways to read EPKO
+
+- [llms.txt](https://epko.tech/llms.txt) and [llms-full.txt](https://epko.tech/llms-full.txt)
+- Every page as Markdown: add `.md` to the URL or send `Accept: text/markdown`
+- [Sitemap](https://epko.tech/sitemap.xml) and [blog RSS](https://epko.tech/blog/rss.xml) ([English](https://epko.tech/en/blog/rss.xml))
+
+## Contact
+
+Questions about the server or a project: [epko.tech/en/contact](https://epko.tech/en/contact) or biuro@epko.tech. Issues in this repository are welcome too.

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "tech.epko/epko",
+  "title": "EPKO TECH",
+  "description": "Custom software, automation and AI from Poland: services, case studies, pricing, blog, free audit.",
+  "version": "1.1.0",
+  "websiteUrl": "https://epko.tech",
+  "repository": {
+    "url": "https://github.com/EPKO-Tech/epko-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://epko.tech/brand/epko/png/epko-app-icon-dark-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://epko.tech/mcp"
+    }
+  ]
+}
