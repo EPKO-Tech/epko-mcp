@@ -1,5 +1,7 @@
 # EPKO TECH MCP server
 
+[![EPKO TECH MCP connector](https://glama.ai/mcp/connectors/tech.epko/epko/badges/score.svg)](https://glama.ai/mcp/connectors/tech.epko/epko)
+
 Public [Model Context Protocol](https://modelcontextprotocol.io) server of **[EPKO TECH](https://epko.tech)**, a Polish team that builds custom software, automations and AI assistants for companies, and runs its own products.
 
 Connect it to your AI assistant and ask about EPKO: what we do, what it costs, what we have built, what we write about, and how to reach us. Reading needs no sign-in and no API key.
@@ -90,6 +92,10 @@ The two write tools are meant to be called only when the user asks for it, with 
 - [llms.txt](https://epko.tech/llms.txt) and [llms-full.txt](https://epko.tech/llms-full.txt)
 - Every page as Markdown: add `.md` to the URL or send `Accept: text/markdown`
 - [Sitemap](https://epko.tech/sitemap.xml) and [blog RSS](https://epko.tech/blog/rss.xml) ([English](https://epko.tech/en/blog/rss.xml))
+
+## Try it in Glama
+
+The server is listed in the [Glama MCP directory](https://glama.ai/mcp/connectors/tech.epko/epko). There you can browse its tools, check its quality score and test it online with MCP Inspector before you connect it.
 
 ## Contact
 
