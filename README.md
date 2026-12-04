@@ -69,6 +69,9 @@ Read tools are annotated `readOnlyHint: true` and return Markdown plus `structur
 | `get_pricing` | The current price list from our ERP, net amounts. Assistants should quote only these numbers. |
 | `search_blog` | Blog posts by phrase, or the latest posts. |
 | `get_blog_post` | A full blog post in Markdown, by slug or URL. |
+| `list_reports` | EPKO data reports built on Statistics Poland (GUS) and Eurostat data, such as "AI in Polish companies 2026": title, date, URL, licence (CC BY 4.0), sections and datasets with links to CSV files. |
+| `get_report` | A report in Markdown: key findings, sections with figures, data tables, methodology, sources and how to cite it. Optionally one section or one dataset. |
+| `check_website` | A quick automated check of a homepage: accessibility basics, cookies and privacy, HTTPS and security headers. Returns a preview (score 0–100, three area scores, the top two issues). The full result goes only to someone with an e-mail address in the checked domain. Collects no personal data. |
 | `get_sitemap` | Every public URL of epko.tech, grouped by section, with language and last update. |
 | `get_page` | Any public epko.tech page as clean Markdown. |
 | `send_inquiry` | Sends an inquiry to the EPKO team. Requires the user's explicit consent (`consent: true`). |
