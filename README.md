@@ -99,4 +99,4 @@ The server is listed in the [Glama MCP directory](https://glama.ai/mcp/connector
 
 ## Contact
 
-Questions about the server or a project: [epko.tech/en/contact](https://epko.tech/en/contact) or biuro@epko.tech. Issues in this repository are welcome too.
+Questions about the server or a project: [epko.tech/en/contact](https://epko.tech/en/contact) or office@epko.tech. Issues in this repository are welcome too.
