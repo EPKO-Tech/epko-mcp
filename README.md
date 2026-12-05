@@ -1,6 +1,8 @@
 # EPKO TECH MCP server
 
 [![EPKO TECH MCP connector](https://glama.ai/mcp/connectors/tech.epko/epko/badges/score.svg)](https://glama.ai/mcp/connectors/tech.epko/epko)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/epko-tech/epko-mcp)
+[![Official MCP Registry: tech.epko/epko](https://img.shields.io/badge/MCP%20Registry-tech.epko%2Fepko-C8102E)](https://registry.modelcontextprotocol.io/v0/servers?search=tech.epko)
 
 Public [Model Context Protocol](https://modelcontextprotocol.io) server of **[EPKO TECH](https://epko.tech)**, a Polish team that builds custom software, automations and AI assistants for companies, and runs its own products.
 
@@ -93,9 +95,11 @@ The two write tools are meant to be called only when the user asks for it, with 
 - Every page as Markdown: add `.md` to the URL or send `Accept: text/markdown`
 - [Sitemap](https://epko.tech/sitemap.xml) and [blog RSS](https://epko.tech/blog/rss.xml) ([English](https://epko.tech/en/blog/rss.xml))
 
-## Try it in Glama
+## Where it is listed
 
-The server is listed in the [Glama MCP directory](https://glama.ai/mcp/connectors/tech.epko/epko). There you can browse its tools, check its quality score and test it online with MCP Inspector before you connect it.
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=tech.epko) as `tech.epko/epko`.
+- [Glama MCP directory](https://glama.ai/mcp/connectors/tech.epko/epko): browse the tools, check the quality score and test the server online with MCP Inspector before you connect it.
+- [mcpservers.org](https://mcpservers.org/servers/epko-tech/epko-mcp).
 
 ## Contact
 
