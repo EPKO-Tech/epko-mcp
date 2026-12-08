@@ -1,10 +1,10 @@
-# EPKO TECH MCP server
+# EPKO MCP server
 
-[![EPKO TECH MCP connector](https://glama.ai/mcp/connectors/tech.epko/epko/badges/score.svg)](https://glama.ai/mcp/connectors/tech.epko/epko)
+[![EPKO MCP connector](https://glama.ai/mcp/connectors/tech.epko/epko/badges/score.svg)](https://glama.ai/mcp/connectors/tech.epko/epko)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/epko-tech/epko-mcp)
 [![Official MCP Registry: tech.epko/epko](https://img.shields.io/badge/MCP%20Registry-tech.epko%2Fepko-C8102E)](https://registry.modelcontextprotocol.io/v0/servers?search=tech.epko)
 
-Public [Model Context Protocol](https://modelcontextprotocol.io) server of **[EPKO TECH](https://epko.tech)**, a Polish team that builds custom software, automations and AI assistants for companies, and runs its own products.
+Public [Model Context Protocol](https://modelcontextprotocol.io) server of **[EPKO](https://epko.tech/en)**. We build custom software, automations and AI assistants for companies, and stay with them after launch. We run our own products in production, so we know what happens to a system in its second and third year.
 
 Connect it to your AI assistant and ask about EPKO: what we do, what it costs, what we have built, what we write about, and how to reach us. Reading needs no sign-in and no API key.
 
@@ -104,3 +104,7 @@ The two write tools are meant to be called only when the user asks for it, with 
 ## Contact
 
 Questions about the server or a project: [epko.tech/en/contact](https://epko.tech/en/contact) or office@epko.tech. Issues in this repository are welcome too.
+
+## License
+
+[MIT](LICENSE), © 2026 [EPKO](https://epko.tech). The license covers this repository (README and `server.json`). The content the server returns comes from [epko.tech](https://epko.tech) and stays EPKO's.
